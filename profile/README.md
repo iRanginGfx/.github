@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=0:0B0F19,50:2563EB,100:7C3AED&amp;text=RanginGfx&amp;fontColor=FFFFFF&amp;fontSize=58&amp;fontAlignY=40&amp;desc=Your%20Digital%20Partner&amp;descAlignY=60&amp;animation=fadeIn" width="100%" alt="RanginGFX - Your Digital Partner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0B0F19,50:2563EB,100:7C3AED&text=RanginGFX&fontColor=FFFFFF&fontSize=58&fontAlignY=40&desc=Your%20Digital%20Partner&descAlignY=60&animation=fadeIn" width="100%" alt="RanginGFX - Your Digital Partner" />
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&amp;weight=600&amp;size=24&amp;pause=1200&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=850&amp;lines=Creative+Digital+Solutions;Professional+Website+Design+%26+Development;Branding+That+Builds+Trust;SEO+%26+Digital+Marketing;Hosting+%26+Cloud+Solutions" alt="RanginGFX Digital Services" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&pause=1200&color=3B82F6&center=true&vCenter=true&width=850&lines=Creative+Digital+Solutions;Professional+Web+Design+%26+Development;Branding+That+Builds+Trust;SEO+%26+Digital+Marketing;Hosting+%26+Cloud+Solutions" alt="RanginGFX Digital Services" />
 
 <br/><br/>
 
 [![Website](https://img.shields.io/badge/Visit_Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rangingfx.com)
-[![Services](https://img.shields.io/badge/Explore_Services-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rangingfx.com/services)
+[![Services](https://img.shields.io/badge/Our_Services-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rangingfx.com/services)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923121700872)
 [![Email](https://img.shields.io/badge/Contact_Us-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@rangingfx.com)
 
@@ -19,10 +19,10 @@
 
 **Branding • Web Development • UI/UX • SEO • Digital Marketing • Hosting**
 
-[About Us](#-about-rangingfx) •
-[Services](#-our-services) •
-[Technology](#-technologies--tools) •
-[Process](#-our-process) •
+[About](#-about-ranginggfx) ·
+[Services](#-our-services) ·
+[Technology](#-technologies--tools) ·
+[Process](#-our-process) ·
 [Contact](#-lets-work-together)
 
 </div>
@@ -31,9 +31,9 @@
 
 ## 🚀 About RanginGFX
 
-**RanginGFX | Your Digital Partner**
+### Your Digital Partner
 
-RanginGFX is a creative digital agency based in Islamabad, Pakistan, delivering professional digital solutions for businesses, startups, entrepreneurs, and growing brands.
+**RanginGFX** is a creative digital agency based in Islamabad, Pakistan, providing professional digital solutions for businesses, startups, entrepreneurs, and growing brands.
 
 We combine creativity, technology, and strategy to build meaningful digital experiences that help businesses establish their identity, improve their online presence, and connect with customers.
 
@@ -171,7 +171,7 @@ Keep websites secure, updated, responsive, and running efficiently.
 
 ### 🌐 Explore Our Digital Services
 
-[![Explore Services](https://img.shields.io/badge/View_All_Services-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rangingfx.com/services)
+[![View Services](https://img.shields.io/badge/View_All_Services-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rangingfx.com/services)
 
 </div>
 
@@ -207,7 +207,7 @@ Keep websites secure, updated, responsive, and running efficiently.
 
 ### Design & Development Tools
 
-<img src="https://skillicons.dev/icons?i=figma,photoshop,illustrator,vscode,git,github&theme=dark" alt="Design and Development Tools" />
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,vscode,git,github&theme=dark" alt="Design and Development Tools" />
 
 <br/><br/>
 
@@ -253,21 +253,17 @@ Provide maintenance, improvements, and ongoing digital support.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=iRanginGfx&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117" alt="RanginGFX GitHub Statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=iRanginGfx&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="RanginGFX GitHub Statistics" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iRanginGfx&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117" alt="RanginGFX Programming Languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=iRanginGfx&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117" alt="RanginGFX GitHub Streak" />
+<img height="170" "RanginGFX Programming Languages" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iRanginGfx&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=0D1117&amp;area=true" width="100%" alt="RanginGFX GitHub Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=iRanginGfx&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" width="100%" alt="RanginGFX GitHub Activity Graph" />
 
 </div>
 
-> GitHub statistics are generated by third-party services and may occasionally be unavailable.
+> GitHub statistics are generated by third-party services and may occasionally be unavailable. Some statistics services focus on individual accounts rather than organizations.
 
 ---
 
@@ -275,33 +271,45 @@ Provide maintenance, improvements, and ongoing digital support.
 
 <div align="center">
 
-### Have a project in mind?
+### Have a Project in Mind?
 
-Whether you need a professional website, memorable branding, better search visibility, or a complete digital presence, RanginGFX is ready to help.
+Whether you need a professional website, memorable branding, better search visibility, or a complete digital presence, **RanginGFX is ready to help.**
 
 **Let's turn your ideas into meaningful digital experiences.**
 
 <br/>
 
-[![Start Your Project](https://img.shields.io/badge/Start_Your_Project-2563EB?style=for-the-badge&logo=rocket&logoColor=white)](mailto:info@rangingfx.com)
+https://img.shields.io/badge/Start_Your_Project-2563EB?style=for-the-badge&logo=github&logoColor=white](mailto:info@rangingfx.com)
 
-[![Visit Website](https://img.shields.io/badge/RanginGFX.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rangingfx.com)
+https://img.shields.io/badge/RanginGFX.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white](https://rangingfx.com)
 
-[![WhatsApp](https://img.shields.io/badge/Chat_on_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923121700872)
+https://img.shields.io/badge/Chat_on_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://wa.me/923121700872)
 
 <br/><br/>
 
 ### 🔗 Connect With Us
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rangingfx)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/rangingfx)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@rangingfx)
+https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://linkedin.com/in/rangingfx)
+https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://facebook.com/rangingfx)
+https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white](https://www.tiktok.com/@rangingfx)
 
 <br/>
 
 📍 **Islamabad, Pakistan**
 
-🌐 **Website:** [RanginGFX.com](00:7C3AED" width="100%" alt="RanginGFX Footer" />
+🌐 **Website:** [RanginGFX.com](https://rangingfx.com)
+
+📧 **Email:** info@rangingfx.com
+
+📱 **WhatsApp:** +92 312 1700 872
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0B0F19,50:2563EB,100:7C3AED" width="100%" alt="RanginGFX Footer" />
 
 ### RanginGFX
 
