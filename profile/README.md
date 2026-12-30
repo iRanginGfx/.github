@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=0:0B0F19,50:2563EB,100:7C3AED&amp;text=RanginGFX&amp;fontColor=FFFFFF&amp;fontSize=58&amp;fontAlignY=40&amp;desc=Your%20Digital%20Partner&amp;descAlignY=60&amp;animation=fadeIn" width="100%" alt="RanginGFX - Your Digital Partner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=0:0B0F19,50:2563EB,100:7C3AED&amp;text=RanginGfx&amp;fontColor=FFFFFF&amp;fontSize=58&amp;fontAlignY=40&amp;desc=Your%20Digital%20Partner&amp;descAlignY=60&amp;animation=fadeIn" width="100%" alt="RanginGFX - Your Digital Partner" />
 
 <br/>
 
